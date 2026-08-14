@@ -1,0 +1,6 @@
+device_type: cisco_ios
+mgmt_interface: VlanXX
+hosts:
+  - host1
+  - host2
+  - host3

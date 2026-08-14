@@ -1,0 +1,8 @@
+hostname,platform,os,sw_version,mgmt_ip
+switch1,Catalyst L3 Switch,IOS-XE,17.18.03,10.0.0.1
+switch2,Catalyst L3 Switch,IOS-XE,17.18.03,10.0.0.2
+switch3,Catalyst L3 Switch,IOS-XE,17.18.03,10.0.0.3
+switch4,Catalyst L3 Switch,IOS-XE,17.18.03,10.0.0.4
+switch5,Catalyst L3 Switch,IOS-XE,17.18.03,10.0.0.5
+switch6,Catalyst L3 Switch,IOS-XE,17.18.03,10.0.0.6
+switch7,Catalyst L3 Switch,IOS-XE,17.18.03,10.0.0.7
